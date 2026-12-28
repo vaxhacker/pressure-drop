@@ -1,0 +1,193 @@
+PRESSURE DROP
+The Waterfall Co. Audio Engineering Team
+WaterfallSim 1.18.0   /   48 kHz stereo   /   24 passages   /   3 hours
+
+Choose Full set for the complete session or Eight takes for a six-minute
+listen through the middle hour. Each passage in the full set lasts 7:30.
+Both MP3 downloads include chapter markers for compatible players.
+
+HOW WE PLAYED IT
+
+WaterfallSim's instruments play their own scores. We move the controls
+around them, changing the length of a cycle, the chance of a strike,
+the damping of a string and the time a sound spends in the room. All
+the instruments, effects and recordings of water come from the simulator.
+
+For this edition, we ran the original performance through WaterfallSim
+1.18.0. Its offline mixer reads the controls 25 times a second at a fixed
+flow and listening distance. The 24 passages overlap by up to 12 seconds.
+
+At 1:15:00, the bass picks up the timing of the last bubbles. At 1:40:45,
+listen for the percussion dropping out of Odd Bank. The grains playing
+backwards seem to take over the pulse. At 1:58:08, the low voice fades
+from The Second Bank and the strings seem to climb. The last passage,
+at 2:52:30, starts with a high, steady sound breaking into droplets.
+
+PLAY THE WATER
+
+Choose Live beside a passage to open its scene in WaterfallSim. Press L
+and switch on Audio on Master. For the whole tour, download the tour file,
+choose Share → Open → Choose a file or photo in WaterfallSim, select
+the tour file and press Open.
+
+The tour uses five mixes per passage. Four slow modulators and a sensor
+responding to the water keep each cue moving. You can change any control
+while listening. Each pass sounds a little different.
+
+EIGHT TAKES   /   A SIX-MINUTE LISTEN
+
+The middle hour brings together eight performances directed by AI agents.
+Each started with a musical instruction. Hear 45 seconds of each in order.
+
+0:00  Leave the Screen Door Open
+      Leave space for the ensemble to answer
+
+0:45  Folded Kite
+      Let five and four find each other
+
+1:30  Night Viaduct
+      Keep a motor running under a drifting pulse
+
+2:15  Loose Change
+      Make the bass breathe around the kick
+
+3:00  Oxide Carousel
+      Throw a drum into the gap before a cut
+
+3:45  Odd Bank
+      Move the second clock one step
+
+4:30  Three Shadows in Glass
+      Trade a sustained timbre for a struck one
+
+5:15  The Second Bank
+      Remove weight at the top of a crescendo
+
+
+I. SOURCE   /   Water becomes a pulse
+
+0:00:00   The Water Wakes   /   78 BPM
+          Grains · Rainmaker · Brïn Éo
+          A long backward intake of spray. When the beads spill, listen behind them for bowed strings.
+          Live in Silver Meadow   ·   Spray → Tuned grains
+
+0:07:30   Road Behind the Falls   /   91 BPM
+          2815 · Steel · PAN•FORD
+          Tires hiss past a steel pan. The road is easiest to hear when the low part pulls away.
+          Live in High Water on Lamp Street   ·   Crest → 2815 tire spray
+
+0:15:00   Circle of Air   /   106 BPM
+          Didgeridoo · Rings · Rainmaker
+          The long breath has a short pulse inside it. The beads tip across the beat every seven beats.
+          Live in Ember Grotto   ·   Impact → Didgeridoo breath
+
+0:22:30   Minnow Switch   /   117 BPM
+          WF-33 · Grains · BAD MATH
+          The bright metal sound breaks into a liquid trill. The bass stops to let it pass.
+          Live in Glass Harmonica   ·   Spray → Grain length
+
+0:30:00   Loose Aerial   /   120 BPM
+          Synth · SP1R1TB0X · Multitap
+          The bass bends into the downbeat. The radio keeps scanning after the drums cut out.
+          Live in Coast Road FM   ·   Crest → Radio interference
+
+0:37:30   Tin Weather   /   136 BPM
+          Metal · Rings · Bells
+          A whistle curls around the bells. Underneath it the three rings keep different lengths.
+          Live in Turbine House   ·   Impact → Bell spread
+
+0:45:00   Low Lock   /   83 BPM
+          Drums · PAN•FORD · Grains
+          The low instrument arrives a fraction late. A clipped drum keeps going in the echo.
+          Live in Midnight Spillway   ·   Spray → Sample position
+
+0:52:30   Hollow of the Mouth   /   69 BPM
+          Chant · Choir · WF-33
+          The mouth of the choir changes shape while the answering voice gets farther away.
+          Live in Helical Spring   ·   Crest → Breath
+
+
+II. PANEL   /   Eight different ways to leave room
+
+1:00:00   Leave the Screen Door Open   /   80 BPM
+          Sankyoku · Brïn Éo
+          A short, dry answer comes in behind the ringing strings. Sometimes both leave the end of a phrase empty.
+          Live in Red Maple Pass   ·   Impact → Shamisen · Mix
+
+1:07:30   Folded Kite   /   120 BPM
+          Sankyoku · Steel · Rings
+          Five beats on the koto, four on the steel pan. Wait for the quick runs to collapse into one round whistle.
+          Live in Rinse Until Blue   ·   Spray → Steel pan bloom
+
+1:15:00   Night Viaduct   /   120 BPM
+          Rings · Synth · 2815
+          The 17-step wooden figure slips against 16. Tire spray takes the place of a long cymbal.
+          Live in The All-Night Substation   ·   Crest → 2815 tire spray
+
+1:22:30   Loose Change   /   120 BPM
+          Rings · Synth · Drums
+          The bass ducks before each kick. When the kick drops out, listen for how much longer the bass seems to get.
+          Live in Broken Orbit Club   ·   Impact → FM attack
+
+1:30:00   Oxide Carousel   /   125 BPM
+          Drums · BAD MATH · Metal
+          A drum hit skips across the stereo field, leaving one last repeat in the gap. Then the kit comes back close.
+          Live in Acid Test No. 5   ·   Spray → Metal · Dry gain
+
+1:37:30   Odd Bank   /   127 BPM
+          BAD MATH · Grains · Wood
+          One click of clock offset lets two impacts meet. The knocks empty out into a long reverse breath.
+          Live in No Clocks Downstairs   ·   Crest → Grain length
+
+1:45:00   Three Shadows in Glass   /   64 BPM
+          WF-2080 · Wood · Bells
+          A sustained edge turns into a struck bell. Three minutes in, the two high voices exchange jobs.
+          Live in The Glass Observatory   ·   Impact → Bell spread
+
+1:52:30   The Second Bank   /   72 BPM
+          Sankyoku · WF-2080 · Choir
+          The drum and drone fall out under the crest. The last thing in the room seems to float upward.
+          Live in Ice Cathedral   ·   Spray → Shakuhachi vibrato
+
+
+III. RETURN   /   The players trade controls
+
+2:00:00   Sleepers on the Bridge   /   112 BPM
+          WF-2080 · Rings · 2815
+          The wood keeps walking while the kick rests. A four-layer chord spreads above the traffic.
+          Live in The Blue Tributary   ·   Crest → 2815 tire spray
+
+2:07:30   Pocket Full of Bolts   /   120 BPM
+          Synth · BAD MATH · Rings
+          The empty spaces in a straight groove fill with ricochets. The bass gives way as they get louder.
+          Live in Copper Mine   ·   Impact → Grain length
+
+2:15:00   Kite Through Machinery   /   125 BPM
+          Sankyoku · Drums · Steel
+          The break disappears under the steel bowl. The strings carry the rhythm until the drum can take it back.
+          Live in The Mercurial Well   ·   Spray → Sankyoku variation
+
+2:22:30   The Answering Shore   /   80 BPM
+          Brïn Éo · Sankyoku · Choir
+          The plucked parts move to the sides of a much bigger room. A slow bow draws a line between them.
+          Live in The Violet Bank   ·   Crest → Vowel color
+
+2:30:00   Little Clocks in the Drain   /   98 BPM
+          Steel · Rings · BAD MATH
+          Listen for two kinds of ticking. The one with a tail belongs to the pan. The dry one keeps changing speed.
+          Live in Havasu Falls   ·   Impact → Steel pan bloom
+
+2:37:30   Last Bus in the Rain   /   90 BPM
+          2815 · SP1R1TB0X · Drums
+          The drums recede behind a wet street. A snare return and a radio scan briefly sound like the same thing.
+          Live in Rain Debt   ·   Spray → 2815 tire spray
+
+2:45:00   Weight Leaves the Room   /   61 BPM
+          WF-2080 · Choir · Grains
+          Only the upper layers swell at the crest. Listen for the air that stays behind as the bottom drops away.
+          Live in The Sky Is in the Pool   ·   Crest → Tuned grains
+
+2:52:30   The Water Stays   /   62 BPM
+          Brïn Éo · Grains · Falls
+          The opening beads return much slower. The grains turn forward and the last pulse dissolves into the falls.
+          Live in Hidden Sanctuary   ·   Impact → Tuned grains
